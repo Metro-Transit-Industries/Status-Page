@@ -19,7 +19,7 @@ status-website:
   themeUrl: https://status.metrotransitindustries.com/metrotransitindustries-theme.css
   # baseUrl: /your-repo-name
   logoUrl: https://metrotransitindustries.com/assets/logos/big.webp
-  name: Upptime
+  name: MTI Status
   introTitle: "**Metro Transit Status*"
   introMessage: This is the Metro Transit Industries status page, showing the status and uptime of all MTI services, including websites and Discord bots.
   navbar:
